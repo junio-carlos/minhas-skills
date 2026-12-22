@@ -17,3 +17,25 @@ desktop.ini
 # Editores
 .vscode/
 .idea/
+
+# Python e ambientes virtuais
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Arquivos pesados de mídia e pastas de trabalho de vídeo
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.ass
+*.srt
+.work_*/
+output/
+out/

@@ -1,0 +1,45 @@
+{
+  "name": "tiktok-impacto",
+  "description": "Alta retenção para TikTok e Reels: caixa alta, palavra ativa em amarelo neon com leve zoom e margem segura acima da interface.",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "framing": "crop",
+    "crf": 20,
+    "preset_encoder": "medium"
+  },
+  "audio": {
+    "normalize": true,
+    "target_lufs": -14.0,
+    "true_peak": -1.5,
+    "lra": 11.0,
+    "remove_silence": true,
+    "silence_margin": "0.18sec",
+    "silence_threshold": "4%"
+  },
+  "transcription": {
+    "model": "small",
+    "language": "pt",
+    "device": "auto"
+  },
+  "subtitles": {
+    "enabled": true,
+    "font_name": "Arial Black",
+    "font_size": 74,
+    "base_color": "#FFFFFF",
+    "active_color": "#FFE600",
+    "outline_color": "#000000",
+    "shadow_color": "#000000",
+    "outline_width": 6,
+    "shadow_depth": 3,
+    "alignment": 2,
+    "margin_h": 90,
+    "margin_v": 420,
+    "uppercase": true,
+    "active_scale_pct": 108,
+    "max_words_per_chunk": 3,
+    "max_chars_per_chunk": 22,
+    "max_pause_seconds": 0.65
+  }
+}

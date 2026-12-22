@@ -1,0 +1,43 @@
+{
+  "name": "faceless-cinema",
+  "description": "Ideal para vídeos faceless/B-roll ou cortes de tela horizontal: fundo desfocado 9:16 e legenda centralizada de alto impacto em dourado.",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "framing": "blur-bg",
+    "crf": 20,
+    "preset_encoder": "medium"
+  },
+  "audio": {
+    "normalize": true,
+    "target_lufs": -14.0,
+    "true_peak": -1.5,
+    "lra": 11.0,
+    "remove_silence": false
+  },
+  "transcription": {
+    "model": "small",
+    "language": "pt",
+    "device": "auto"
+  },
+  "subtitles": {
+    "enabled": true,
+    "font_name": "Arial Black",
+    "font_size": 78,
+    "base_color": "#FFFFFF",
+    "active_color": "#FFB703",
+    "outline_color": "#000000",
+    "shadow_color": "#000000",
+    "outline_width": 7,
+    "shadow_depth": 4,
+    "alignment": 5,
+    "margin_h": 100,
+    "margin_v": 0,
+    "uppercase": true,
+    "active_scale_pct": 110,
+    "max_words_per_chunk": 2,
+    "max_chars_per_chunk": 18,
+    "max_pause_seconds": 0.6
+  }
+}

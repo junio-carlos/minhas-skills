@@ -1,0 +1,45 @@
+{
+  "name": "reels-clean",
+  "description": "Visual limpo e moderno para Reels educativos e autoridade: texto natural (sem caixa alta), destaque ciano suave e blocos de até 4 palavras.",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "framing": "crop",
+    "crf": 19,
+    "preset_encoder": "medium"
+  },
+  "audio": {
+    "normalize": true,
+    "target_lufs": -14.0,
+    "true_peak": -1.5,
+    "lra": 11.0,
+    "remove_silence": true,
+    "silence_margin": "0.22sec",
+    "silence_threshold": "4%"
+  },
+  "transcription": {
+    "model": "small",
+    "language": "pt",
+    "device": "auto"
+  },
+  "subtitles": {
+    "enabled": true,
+    "font_name": "Segoe UI",
+    "font_size": 64,
+    "base_color": "#FFFFFF",
+    "active_color": "#00F5D4",
+    "outline_color": "#111111",
+    "shadow_color": "#000000",
+    "outline_width": 4,
+    "shadow_depth": 2,
+    "alignment": 2,
+    "margin_h": 100,
+    "margin_v": 440,
+    "uppercase": false,
+    "active_scale_pct": 105,
+    "max_words_per_chunk": 4,
+    "max_chars_per_chunk": 26,
+    "max_pause_seconds": 0.7
+  }
+}

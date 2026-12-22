@@ -1,0 +1,21 @@
+{
+  "narration_text": "Você ainda perde horas legendando vídeos curtos na mão? Com Python, FFmpeg e Whisper, você transforma qualquer vídeo bruto em um Reel pronto em menos de dois minutos.",
+  "tts_voice": "pt-BR-AntonioNeural",
+  "tts_rate": "+6%",
+  "background_music": "assets/trilha-sutil.mp3",
+  "music_volume": 0.12,
+  "scenes": [
+    {
+      "asset": "assets/cena_01.jpg",
+      "duration_s": 4.5
+    },
+    {
+      "asset": "assets/cena_02_broll.mp4",
+      "duration_s": 5.0
+    },
+    {
+      "asset": "assets/cena_03.jpg",
+      "duration_s": 4.5
+    }
+  ]
+}

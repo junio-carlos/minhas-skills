@@ -1,0 +1,18 @@
+{
+  "source_note": "Exemplo de arquivo clips.json gerado após analisar a transcrição de um vídeo longo.",
+  "clips": [
+    {
+      "id": "corte_01_gancho_erro_comum",
+      "start": "00:02:14",
+      "end": "00:02:58",
+      "hook": "O erro que faz 90% das pessoas travarem nos primeiros 3 segundos"
+    },
+    {
+      "id": "corte_02_passo_a_passo",
+      "start": "00:08:40",
+      "end": "00:09:32",
+      "hook": "Como automatizar isso em 3 passos simples",
+      "no_silence_cut": false
+    }
+  ]
+}
