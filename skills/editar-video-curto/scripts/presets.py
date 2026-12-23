@@ -8,10 +8,11 @@ from typing import Any
 
 SKILL_ROOT = Path(__file__).resolve().parent.parent
 PRESETS_DIR = SKILL_ROOT / "resources" / "presets"
+FONTS_DIR = SKILL_ROOT / "resources" / "fonts"
 
 DEFAULT_PRESET: dict[str, Any] = {
     "name": "tiktok-impacto",
-    "description": "Padrão de alta retenção para TikTok e Instagram Reels (9:16).",
+    "description": "Alta retenção para TikTok e Reels: Montserrat ExtraBold, sombra suave e destaque pop em amarelo.",
     "video": {
         "width": 1080,
         "height": 1920,
@@ -30,27 +31,37 @@ DEFAULT_PRESET: dict[str, Any] = {
         "silence_threshold": "4%",
     },
     "transcription": {
-        "model": "small",
+        "model": "large-v3-turbo",
         "language": "pt",
         "device": "auto",
+        "beam_size": 5,
+        "initial_prompt": "Transcrição fiel em português do Brasil, com gírias naturais, nomes próprios e pontuação correta.",
     },
     "subtitles": {
         "enabled": True,
-        "font_name": "Arial Black",
-        "font_size": 74,
+        "font_name": "Montserrat ExtraBold",
+        "font_size": 66,
+        "bold": False,
+        "spacing": 1.5,
         "base_color": "#FFFFFF",
         "active_color": "#FFE600",
-        "outline_color": "#000000",
+        "outline_color": "#0D0D0D",
         "shadow_color": "#000000",
-        "outline_width": 6,
-        "shadow_depth": 3,
+        "outline_width": 5,
+        "shadow_depth": 0,
+        "soft_shadow_enabled": True,
+        "soft_shadow_border": 10,
+        "soft_shadow_blur": 5.0,
+        "soft_shadow_alpha": 90,
         "alignment": 2,
-        "margin_h": 90,
-        "margin_v": 420,
+        "margin_h": 95,
+        "margin_v": 430,
         "uppercase": True,
-        "active_scale_pct": 108,
+        "animate_pop": True,
+        "active_pop_peak_pct": 113,
+        "active_scale_pct": 105,
         "max_words_per_chunk": 3,
-        "max_chars_per_chunk": 22,
+        "max_chars_per_chunk": 19,
         "max_pause_seconds": 0.65,
     },
 }

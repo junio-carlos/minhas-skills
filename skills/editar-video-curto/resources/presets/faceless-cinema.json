@@ -1,6 +1,6 @@
 {
   "name": "faceless-cinema",
-  "description": "Ideal para vídeos faceless/B-roll ou cortes de tela horizontal: fundo desfocado 9:16 e legenda centralizada de alto impacto em dourado.",
+  "description": "Ideal para vídeos faceless/B-roll ou cortes de tela horizontal: fundo desfocado 9:16 e Montserrat ExtraBold centralizada em dourado.",
   "video": {
     "width": 1080,
     "height": 1920,
@@ -17,27 +17,36 @@
     "remove_silence": false
   },
   "transcription": {
-    "model": "small",
+    "model": "large-v3-turbo",
     "language": "pt",
-    "device": "auto"
+    "device": "auto",
+    "beam_size": 5
   },
   "subtitles": {
     "enabled": true,
-    "font_name": "Arial Black",
-    "font_size": 78,
+    "font_name": "Montserrat ExtraBold",
+    "font_size": 72,
+    "bold": false,
+    "spacing": 1.8,
     "base_color": "#FFFFFF",
     "active_color": "#FFB703",
-    "outline_color": "#000000",
+    "outline_color": "#0A0A0A",
     "shadow_color": "#000000",
-    "outline_width": 7,
-    "shadow_depth": 4,
+    "outline_width": 5.5,
+    "shadow_depth": 0,
+    "soft_shadow_enabled": true,
+    "soft_shadow_border": 12,
+    "soft_shadow_blur": 6.0,
+    "soft_shadow_alpha": 85,
     "alignment": 5,
     "margin_h": 100,
     "margin_v": 0,
     "uppercase": true,
-    "active_scale_pct": 110,
+    "animate_pop": true,
+    "active_pop_peak_pct": 114,
+    "active_scale_pct": 106,
     "max_words_per_chunk": 2,
-    "max_chars_per_chunk": 18,
+    "max_chars_per_chunk": 17,
     "max_pause_seconds": 0.6
   }
 }

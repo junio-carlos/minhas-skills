@@ -1,6 +1,6 @@
 {
   "name": "reels-clean",
-  "description": "Visual limpo e moderno para Reels educativos e autoridade: texto natural (sem caixa alta), destaque ciano suave e blocos de até 4 palavras.",
+  "description": "Visual editorial limpo estilo CapCut: Poppins ExtraBold em texto natural, sombra difusa suave e destaque pop verde-menta.",
   "video": {
     "width": 1080,
     "height": 1920,
@@ -15,31 +15,40 @@
     "true_peak": -1.5,
     "lra": 11.0,
     "remove_silence": true,
-    "silence_margin": "0.22sec",
+    "silence_margin": "0.20sec",
     "silence_threshold": "4%"
   },
   "transcription": {
-    "model": "small",
+    "model": "large-v3-turbo",
     "language": "pt",
-    "device": "auto"
+    "device": "auto",
+    "beam_size": 5
   },
   "subtitles": {
     "enabled": true,
-    "font_name": "Segoe UI",
-    "font_size": 64,
+    "font_name": "Poppins ExtraBold",
+    "font_size": 58,
+    "bold": false,
+    "spacing": 1.0,
     "base_color": "#FFFFFF",
-    "active_color": "#00F5D4",
+    "active_color": "#22F59E",
     "outline_color": "#111111",
     "shadow_color": "#000000",
-    "outline_width": 4,
-    "shadow_depth": 2,
+    "outline_width": 4.5,
+    "shadow_depth": 0,
+    "soft_shadow_enabled": true,
+    "soft_shadow_border": 9,
+    "soft_shadow_blur": 5.5,
+    "soft_shadow_alpha": 95,
     "alignment": 2,
     "margin_h": 100,
     "margin_v": 440,
     "uppercase": false,
-    "active_scale_pct": 105,
-    "max_words_per_chunk": 4,
-    "max_chars_per_chunk": 26,
+    "animate_pop": true,
+    "active_pop_peak_pct": 111,
+    "active_scale_pct": 104,
+    "max_words_per_chunk": 3,
+    "max_chars_per_chunk": 22,
     "max_pause_seconds": 0.7
   }
 }

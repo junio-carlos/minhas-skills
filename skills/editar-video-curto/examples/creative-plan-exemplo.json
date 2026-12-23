@@ -1,0 +1,85 @@
+{
+  "hook_banner": {
+    "kicker": "LISTA DO DIA",
+    "top_line": "COISAS QUE ACHO",
+    "highlight": "CHIQUE",
+    "start": 0.0,
+    "end": 6.4,
+    "y": 95,
+    "motion": "drop-float"
+  },
+  "emphasis_words": [
+    "chique",
+    "super",
+    "educada",
+    "barulhenta",
+    "baixinho",
+    "gritando",
+    "terapia",
+    "resolvidas",
+    "chiqueza"
+  ],
+  "topic_badges": [
+    {
+      "icon": "watch",
+      "label": "Relógio de ponteiro",
+      "start": 6.5,
+      "end": 11.8,
+      "y": 125,
+      "motion": "slide-top"
+    },
+    {
+      "icon": "sparkle",
+      "label": "Ser educada",
+      "start": 25.5,
+      "end": 31.5,
+      "y": 125,
+      "motion": "slide-top"
+    },
+    {
+      "icon": "volume_low",
+      "label": "Falar baixo",
+      "start": 42.5,
+      "end": 48.2,
+      "y": 125,
+      "motion": "slide-top"
+    },
+    {
+      "icon": "heart",
+      "label": "Cuidar da mente",
+      "start": 73.5,
+      "end": 79.0,
+      "y": 125,
+      "motion": "slide-top"
+    }
+  ],
+  "hero_callouts": [
+    {
+      "text": "Super Chique",
+      "subtitle": "elegância pura",
+      "start": 21.8,
+      "end": 24.4,
+      "y": 640,
+      "motion": "left-to-right",
+      "mute_subtitles": false
+    },
+    {
+      "text": "Terapia",
+      "subtitle": "autocuidado é tudo",
+      "start": 79.1,
+      "end": 81.9,
+      "y": 720,
+      "motion": "left-to-right",
+      "mute_subtitles": true
+    },
+    {
+      "text": "Chiqueza!",
+      "subtitle": "comenta aí",
+      "start": 92.6,
+      "end": 94.8,
+      "y": 680,
+      "motion": "left-to-right",
+      "mute_subtitles": false
+    }
+  ]
+}

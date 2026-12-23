@@ -1,0 +1,58 @@
+{
+  "name": "rosa-chique",
+  "description": "Design feminino editorial para TikTok e Reels: fonte arredondada Mali Bold bem grande (116px), paleta rosa & berry (sem preto duro), palavras de destaque maiores e brilho suave.",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "framing": "crop",
+    "crf": 19,
+    "preset_encoder": "medium"
+  },
+  "audio": {
+    "normalize": true,
+    "target_lufs": -14.0,
+    "true_peak": -1.5,
+    "lra": 11.0,
+    "remove_silence": true,
+    "silence_margin": "0.18sec",
+    "silence_threshold": "4%"
+  },
+  "transcription": {
+    "model": "large-v3-turbo",
+    "language": "pt",
+    "device": "auto",
+    "beam_size": 5
+  },
+  "subtitles": {
+    "enabled": true,
+    "font_name": "Mali",
+    "font_size": 116,
+    "bold": true,
+    "italic": false,
+    "spacing": 1.0,
+    "base_color": "#FFF7FA",
+    "active_color": "#FF4D94",
+    "emphasis_color": "#FFB8D9",
+    "emphasis_active_color": "#FF1E78",
+    "emphasis_scale_pct": 118,
+    "outline_color": "#4A0E2E",
+    "shadow_color": "#2A0619",
+    "outline_width": 8.5,
+    "shadow_depth": 0,
+    "soft_shadow_enabled": true,
+    "soft_shadow_border": 16,
+    "soft_shadow_blur": 8.0,
+    "soft_shadow_alpha": 78,
+    "alignment": 2,
+    "margin_h": 65,
+    "margin_v": 400,
+    "uppercase": false,
+    "animate_pop": true,
+    "active_pop_peak_pct": 114,
+    "active_scale_pct": 106,
+    "max_words_per_chunk": 3,
+    "max_chars_per_chunk": 15,
+    "max_pause_seconds": 0.65
+  }
+}
